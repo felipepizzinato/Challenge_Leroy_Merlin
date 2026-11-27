@@ -261,7 +261,7 @@ com o repositório GitHub, permitindo automatizar novas publicações.
 ### Links de Acesso
 
 - Back-end: https://challenge-leroy-merlin.onrender.com
-- Front-end: [Adicionar URL da Vercel]
+- Front-end: https://leroy-localiza.vercel.app/
 
 ## Benefícios Esperados
 
@@ -304,9 +304,8 @@ com o repositório GitHub, permitindo automatizar novas publicações.
 
 | Nome | RM |
 |---|---|
-| Nome do integrante | RM000000 |
-| Nome do integrante | RM000000 |
-| Nome do integrante | RM000000 |
+| Felipe Pizzinato Bigatto Garcia | rm573557 |
+| Henrique Pecora Vieira de Souza | rm571402 |
 
 ---
 
